@@ -1,6 +1,6 @@
 # 第一週
 
-‵ ‵ ‵html
+```html
 <!DOCTYPE html>
 <html>
 <head>

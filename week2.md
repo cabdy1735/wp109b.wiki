@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-HTML 教學
 <html>
 <body>
 

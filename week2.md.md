@@ -49,19 +49,19 @@ ps.顏色tomato
 <pre>不格式化</p>
 
 <p>普通文字<b>粗體</b>普通文字</p>
-<b> - Bold text
-<strong> - Important text
-<i> - Italic text
-<em> - Emphasized text
-<mark> - Marked text
-<small> - Smaller text
-<del> - Deleted text
-<ins> - Inserted text
-<sub> - Subscript text
-<sup> - Superscript text
-<q>引用("")</q>
-<abbr>縮寫
-<cite>斜引用
+  <b> - Bold text粗體<b>
+  <strong> - Important text 重要文字<string>
+  <i> - Italic text斜體<i>
+  <em> - Emphasized text強調<em>
+  <mark> - Marked text標記<mark>
+  <small> - Smaller text較小文字<small>
+  <del> - Deleted text刪除<del>
+  <ins> - Inserted text插入<ins>
+  <sub> - Subscript text下標<sub>
+  <sup> - Superscript text上標<sup>
+  <q>引用("")</q>
+  <abbr>縮寫<abbr>
+  <cite>斜引用<cite>
 
 
 <blockqute cite="超連結">引用內容<blockquote>

@@ -11,6 +11,8 @@
 <h1>This is a Heading</h1>
 <p>This is a paragraph.</p>
 
-</body>
-</html>
-```
+
+<p>上傳指令<p>
+<p>git add -A<p>
+<p>git commit -m ""<p>
+<p>git push origin main</p>

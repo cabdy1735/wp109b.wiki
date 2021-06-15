@@ -1,0 +1,56 @@
+```
+翻譯
+var e2c = { dog: '狗', cat: '貓', a: '一隻', chase: '追', eat: '吃' };
+
+function look (e) {
+  return e2c[e]
+}
+
+console.log('args=', Deno.args)
+let e = Deno.args[0] // 從 process.argv 這個陣列取出第二個元素
+let c = look(e)
+console.log(e + '=' + c)
+
+
+
+計算
+class Circle {
+    constructor(r) {
+      this.r = r
+    }
+    area() {
+      return 3.14*this.r*this.r;
+    }
+}
+  
+var c1 = new Circle(1)
+console.log("c1.r=%d", c1.r);
+console.log("c1.area()=%d", c1.area());
+var c2 = new Circle(2)
+console.log("c2.area()=%d", c2.area());
+
+
+物件計算
+class Circle {
+    constructor(r) {
+      this.r = r
+    }
+    setRadius(r) {
+      this.r = r
+      return this
+    }
+    area() {
+      return 3.14*this.r*this.r;
+    }
+  }
+  
+  var c1 = new Circle(1)
+  console.log("c1.r=%d", c1.r);
+  console.log("c1.area()=%d", c1.area());
+  var c2 = new Circle(2)
+  console.log("c2.area()=%d", c2.area());
+  console.log("c2.setRadius(3).area()=%d", c2.setRadius(3).area());
+  console.log("c2.area()=%d", c2.area());
+  console.log("c2.setRadius(6).setRadius(7).area()=%d", c2.setRadius(6).setRadius(7).area());
+```
+© 2021 GitHub, Inc.
